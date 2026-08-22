@@ -5,8 +5,8 @@ bot_token = 'your_token'
 admin_id = 12345678
 
 # API ID и API HASH
-api_id = 21960140  # замени с https://my.telegram.org/auth
-api_hash = '469f85c7511f6f878df394ef11adb6ba' # замени с https://my.telegram.org/auth
+api_id = 123456  # замени с https://my.telegram.org/auth
+api_hash = '' # замени с https://my.telegram.org/auth
 
 # Список "Дорогих фонов"
 expensive_backdrops = ['Black', 'Onyx Black', 'Midnight Blue']
